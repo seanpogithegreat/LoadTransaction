@@ -1,0 +1,6 @@
+@LoaddTransactionnAPI_HostAddress = http://localhost:5277
+
+GET {{LoaddTransactionnAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
